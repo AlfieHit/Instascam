@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login • Instagram</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+
+<body>
+    <main class="container">
+        <section class="visuals">
+            <div class="landing-image-container">
+                <img src="landing-3x.png" alt="Instagram Landing" class="landing-image">
+            </div>
+        </section>
+
+        <section class="auth-section">
+            <div class="auth-box login-box">
+                <div class="logo-container">
+                    <img src="Instagram_logo.svg.png" alt="Instagram" class="instagram-logo-img">
+                </div>
+
+                <form class="login-form">
+                    <div class="input-container">
+                        <input type="text" id="username" placeholder="Phone number, username, or email" required>
+                    </div>
+                    <div class="input-container">
+                        <input type="password" id="password" placeholder="Password" required>
+                    </div>
+                    <button type="submit" class="login-btn" id="loginBtn">Log in</button>
+
+                    <div class="separator">
+                        <div class="line"></div>
+                        <div class="or-text">OR</div>
+                        <div class="line"></div>
+                    </div>
+
+                    <div class="fb-login">
+                        <button type="button" class="fb-login-btn">
+                            <span class="fb-icon"></span>
+                            Log in with Facebook
+                        </button>
+                    </div>
+
+                    <a href="https://www.instagram.com/accounts/password/reset/" class="forgot-password">Forgot
+                        password?</a>
+                </form>
+            </div>
+
+            <div class="auth-box signup-box">
+                <p>Don't have an account? <a href="https://www.instagram.com/accounts/emailsignup/">Sign up</a></p>
+            </div>
+
+            <div class="get-the-app">
+                <p>Get the app.</p>
+                <div class="app-links">
+                    <a href="https://itunes.apple.com/app/instagram/id389801252?pt=428134&ct=igweb.loginPage.badge&mt=8&vt=lo"
+                        class="app-store-btn google-play"></a>
+                    <a href="https://www.microsoft.com/store/apps/9nblggh5l9xt?vt=lo"
+                        class="app-store-btn microsoft"></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <nav class="footer-nav">
+            <a href="https://about.meta.com/">Meta</a>
+            <a href="https://about.instagram.com/">About</a>
+            <a href="https://about.instagram.com/blog/">Blog</a>
+            <a href="https://about.instagram.com/about-us/careers">Jobs</a>
+            <a href="https://help.instagram.com/">Help</a>
+            <a href="https://developers.facebook.com/docs/instagram">API</a>
+            <a
+                href="https://privacycenter.instagram.com/policy/?entry_point=ig_help_center_data_policy_redirect">Privacy</a>
+            <a href="https://help.instagram.com/581066165581870/">Terms</a>
+            <a href="https://www.instagram.com/explore/locations/">Locations</a>
+            <a href="https://www.instagram.com/web/lite/">Instagram Lite</a>
+            <a href="https://www.threads.net/">Threads</a>
+            <a href="https://www.facebook.com/help/instagram/261704639352628">Contact Uploading & Non-Users</a>
+            <a href="https://about.meta.com/technologies/meta-verified/">Meta Verified</a>
+        </nav>
+        <div class="footer-bottom">
+            <select class="language-select">
+                <option value="en">English</option>
+                <option value="de">German</option>
+            </select>
+            <span class="copyright">© 2026 Instagram from Meta</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

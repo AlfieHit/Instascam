@@ -1,0 +1,337 @@
+:root {
+    --bg-color: #fafafa;
+    --border-color: #dbdbdb;
+    --btn-blue: #0095f6;
+    --btn-blue-disabled: #b2dffc;
+    --fb-blue: #385185;
+    --text-black: #262626;
+    --text-grey: #8e8e8e;
+    --link-blue: #00376b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-black);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+    padding: 32px 0;
+    margin: 0 auto;
+    width: 100%;
+    max-width: 935px;
+}
+
+/* Visuals Section (Desktop only) */
+.visuals {
+    margin-right: -15px;
+    /* Fine-tuned for the landing image */
+    display: none;
+    flex-shrink: 0;
+}
+
+@media (min-width: 876px) {
+    .visuals {
+        display: block;
+        margin-bottom: 12px;
+    }
+}
+
+.landing-image-container {
+    width: 454px;
+    height: 618px;
+    position: relative;
+    overflow: hidden;
+}
+
+.landing-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.placeholder-img {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    opacity: 0.15;
+    border-radius: 20px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+/* Auth Section */
+.auth-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 350px;
+}
+
+.auth-box {
+    background-color: white;
+    border: 1px solid var(--border-color);
+    width: 100%;
+    padding: 10px 0;
+    margin-bottom: 10px;
+}
+
+.login-box {
+    padding-top: 36px;
+    padding-bottom: 20px;
+}
+
+.logo-container {
+    text-align: center;
+    margin-bottom: 36px;
+}
+
+.instagram-logo-img {
+    height: 51px;
+    width: auto;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    padding: 0 40px;
+}
+
+.input-container {
+    margin-bottom: 6px;
+}
+
+.input-container input {
+    width: 100%;
+    background-color: #fafafa;
+    border: 1px solid var(--border-color);
+    border-radius: 3px;
+    padding: 9px 8px 7px;
+    font-size: 12px;
+    outline: none;
+}
+
+.input-container input::placeholder {
+    color: var(--text-grey);
+}
+
+.input-container input:focus {
+    border-color: #a8a8a8;
+}
+
+.login-btn {
+    background-color: var(--btn-blue);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 7px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 8px 0;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.login-btn:disabled {
+    background-color: var(--btn-blue-disabled);
+    cursor: default;
+}
+
+.login-btn:hover:not(:disabled) {
+    background-color: #1877f2;
+}
+
+.separator {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    margin-bottom: 18px;
+}
+
+.line {
+    flex-grow: 1;
+    height: 1px;
+    background-color: var(--border-color);
+}
+
+.or-text {
+    color: var(--text-grey);
+    font-size: 13px;
+    font-weight: 600;
+    margin: 0 18px;
+}
+
+.fb-login {
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.fb-login-btn {
+    background: none;
+    border: none;
+    color: var(--fb-blue);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.fb-icon {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    background-image: url('https://www.instagram.com/static/images/web/white_gradient_android.png/d04a434033af.png');
+    /* Fallback or small icon if available */
+    background-repeat: no-repeat;
+    background-size: 440px 411px;
+    background-position: -414px -259px;
+    margin-right: 8px;
+}
+
+.forgot-password {
+    color: var(--link-blue);
+    font-size: 12px;
+    text-align: center;
+    text-decoration: none;
+    display: block;
+    margin-top: 12px;
+}
+
+/* Signup Box */
+.signup-box {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.signup-box p {
+    font-size: 14px;
+}
+
+.signup-box a {
+    color: var(--btn-blue);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Get the app */
+.get-the-app {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.get-the-app p {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.app-links {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.app-store-btn {
+    height: 40px;
+    width: 136px;
+    background-size: auto;
+    background-repeat: no-repeat;
+}
+
+.google-play {
+    background-image: url('https://static.cdninstagram.com/rsrc.php/v3/yz/r/c5Rp7Ym_f_U.png');
+    background-size: 136px 40px;
+}
+
+.microsoft {
+    background-image: url('https://static.cdninstagram.com/rsrc.php/v3/yu/r/EHY6QnZYdNX.png');
+    background-size: 136px 40px;
+}
+
+/* Footer Colors: #8e8e8e */
+footer {
+    padding: 0 20px;
+    margin-bottom: 52px;
+}
+
+.footer-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 16px;
+    margin-bottom: 12px;
+}
+
+.footer-nav a {
+    color: var(--text-grey);
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.footer-nav a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+
+.language-select {
+    border: none;
+    background: none;
+    color: var(--text-grey);
+    font-size: 12px;
+    cursor: pointer;
+    outline: none;
+}
+
+.copyright {
+    color: var(--text-grey);
+    font-size: 12px;
+}
+
+/* Mobile adjustments */
+@media (max-width: 450px) {
+    body {
+        background-color: white;
+    }
+
+    .auth-box {
+        border: none;
+        background-color: transparent;
+    }
+
+    .container {
+        padding: 0;
+        margin-top: 12px;
+    }
+}
+
+/* Extra large screens */
+@media (min-width: 1200px) {
+    .container {
+        margin-top: 45px;
+    }
+
+    footer {
+        margin-top: 80px;
+    }
+}
